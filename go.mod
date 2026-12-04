@@ -4,8 +4,8 @@ go 1.27
 
 require (
 	github.com/JohannesKaufmann/html-to-markdown/v2 v2.5.2
-	github.com/chromedp/cdproto v0.160.12
-	github.com/chromedp/chromedp v0.24.1
+	github.com/chromedp/cdproto v0.160.13
+	github.com/chromedp/chromedp v0.24.2
 	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/stretchr/testify v1.12.1
 )
