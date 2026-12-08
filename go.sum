@@ -2,10 +2,10 @@ github.com/JohannesKaufmann/dom v0.3.1 h1:J16l9JAHWgkFPR3VIPbQ1gvS0cWab6laK1q7PF
 github.com/JohannesKaufmann/dom v0.3.1/go.mod h1:BZPkf8ZeYrBgABjwJn9iiKt8aiCtkxpHkevms+Yp2DE=
 github.com/JohannesKaufmann/html-to-markdown/v2 v2.5.2 h1:XFJZFWESIWlUEHHjzBuv8RvrtCWnSGlimEX17ysSDb8=
 github.com/JohannesKaufmann/html-to-markdown/v2 v2.5.2/go.mod h1:BHWO8lJzttJLqwuV8Rb1B3OG2OSzLbssZDI1FRg2eAA=
-github.com/chromedp/cdproto v0.161.1 h1:yaNszaKWiC5EMrgnTiRW6dYGbwXdmgiMMV3QokgD6Fo=
-github.com/chromedp/cdproto v0.161.1/go.mod h1:h68JaIuFr9o3yiayxEYhBdvaxgYO3shDrPSYhNlyfu0=
-github.com/chromedp/chromedp v0.24.3 h1:smQ7CE5N8XWZoj7YqRsZ+5fl0NoEImcwOuPi5Y5VkVQ=
-github.com/chromedp/chromedp v0.24.3/go.mod h1:o9EBg6rB57R25JMXR6QMIHdik4D2hiMXM0bZae58RIk=
+github.com/chromedp/cdproto v0.161.2 h1:uKbynxpBFOyENak95S1sIA7Gyc4AhFEdYBVhoKnOSm4=
+github.com/chromedp/cdproto v0.161.2/go.mod h1:h68JaIuFr9o3yiayxEYhBdvaxgYO3shDrPSYhNlyfu0=
+github.com/chromedp/chromedp v0.24.4 h1:P05pKfCLBPQN7uM877+HyYS2ZZCIo8QrLsXNLjO9KPY=
+github.com/chromedp/chromedp v0.24.4/go.mod h1:o9EBg6rB57R25JMXR6QMIHdik4D2hiMXM0bZae58RIk=
 github.com/go-json-experiment/json v0.0.0-20260213210345-44df1a37e875 h1:XGPtjxqp0FS8jj1Z7QGcSOSgyq1fUPjNyJXvi3KfI4A=
 github.com/go-json-experiment/json v0.0.0-20260213210345-44df1a37e875/go.mod h1:uNVvRXArCGbZ508SxYYTC5v1JWoz2voff5pm25jU1Ok=
 github.com/golang-jwt/jwt/v5 v5.3.1 h1:kYf81DTWFe7t+1VvL7eS+jKFVWaUnK9cB1qbwn63YCY=
