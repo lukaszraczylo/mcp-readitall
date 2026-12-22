@@ -3,7 +3,7 @@ module github.com/lukaszraczylo/mcp-readitall
 go 1.27
 
 require (
-	github.com/JohannesKaufmann/html-to-markdown/v2 v2.5.2
+	github.com/JohannesKaufmann/html-to-markdown/v2 v2.5.3
 	github.com/chromedp/cdproto v0.162.2
 	github.com/chromedp/chromedp v0.24.8
 	github.com/modelcontextprotocol/go-sdk v1.9.1
@@ -11,7 +11,7 @@ require (
 )
 
 require (
-	github.com/JohannesKaufmann/dom v0.3.1 // indirect
+	github.com/JohannesKaufmann/dom v0.3.2 // indirect
 	github.com/go-json-experiment/json v0.0.0-20260213210345-44df1a37e875 // indirect
 	github.com/google/jsonschema-go v0.4.4 // indirect
 	github.com/segmentio/asm v1.2.1 // indirect
