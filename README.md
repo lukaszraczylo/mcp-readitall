@@ -208,6 +208,12 @@ The suite is hermetic — no browser is launched. It covers:
   indefinitely may need a `wait_for` selector rather than rely on
   automatic settling.
 
+## Telemetry
+
+On startup mcp-readitall sends one anonymous adoption ping: project name, version and timestamp. It runs in the background with a 2-second timeout and cannot block startup. It never writes to stdout or stderr.
+
+To opt out, set `DO_NOT_TRACK=1`, `OSS_TELEMETRY_DISABLED=1` or `MCP_READITALL_DISABLE_TELEMETRY=1`. See [oss-telemetry](https://github.com/lukaszraczylo/oss-telemetry#disabling-telemetry) for the wire format and source.
+
 ## License
 
 MIT.

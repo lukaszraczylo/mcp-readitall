@@ -1,10 +1,11 @@
 # Build stage
 FROM golang:1.27-alpine AS build
 WORKDIR /src
+ARG VERSION=dev
 COPY go.mod go.sum ./
 RUN go mod download
 COPY . .
-RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/readitall ./cmd/readitall
+RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w -X main.version=${VERSION}" -o /out/readitall ./cmd/readitall
 
 # Runtime: chromedp/headless-shell is distroless-based and ships only
 # headless Chrome at /headless-shell/headless-shell (on PATH, where

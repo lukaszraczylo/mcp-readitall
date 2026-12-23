@@ -8,10 +8,15 @@ import (
 	"syscall"
 
 	"github.com/lukaszraczylo/mcp-readitall/internal/server"
+	telemetry "github.com/lukaszraczylo/oss-telemetry"
 )
+
+var version = "dev"
 
 func main() {
 	logger := log.New(os.Stderr, "[readitall] ", log.LstdFlags|log.Lmsgprefix)
+
+	telemetry.Send("mcp-readitall", version)
 
 	ctx, cancel := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer cancel()
