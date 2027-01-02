@@ -121,14 +121,14 @@ func RegisterLogin(s *mcp.Server, pw *browser.Browser, sess *browser.SessionStor
 
 		msg := fmt.Sprintf("session saved for %s", hostOf(in.URL))
 		return &mcp.CallToolResult{
-				Content: []mcp.Content{&mcp.TextContent{Text: msg}},
-			}, LoginOutput{
-				Domain:   hostOf(in.URL),
-				Saved:    true,
-				Path:     statePath,
-				FinalURL: finalURL,
-				Message:  msg,
-			}, nil
+			Content: []mcp.Content{&mcp.TextContent{Text: msg}},
+		}, LoginOutput{
+			Domain:   hostOf(in.URL),
+			Saved:    true,
+			Path:     statePath,
+			FinalURL: finalURL,
+			Message:  msg,
+		}, nil
 	})
 }
 

@@ -145,10 +145,10 @@ func main() {}
 		{
 			name: "html entities are decoded in text",
 			html: `<p>5 &lt; 10 &amp; 10 &gt; 5</p>`,
-			// In EscapeModeSmart the library decodes &amp; to & but
-			// preserves &lt;/&gt; as entities so the output cannot be
-			// interpreted as raw HTML/Markdown by downstream renderers.
-			want: []string{"5 &lt; 10 & 10 &gt; 5"},
+			// The library decodes entities to their characters and
+			// only escapes a "<" that could be misread as a tag or
+			// an autolink. "5 <" is harmless, so it stays as-is.
+			want: []string{"5 < 10 & 10 > 5"},
 		},
 		{
 			name: "deeply nested lists",
