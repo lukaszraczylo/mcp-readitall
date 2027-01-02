@@ -29,7 +29,7 @@ func RegisterListSessions(s *mcp.Server, store *browser.SessionStore) {
 			return nil, ListSessionsOutput{}, fmt.Errorf("list sessions: %w", err)
 		}
 		var b strings.Builder
-		b.WriteString(fmt.Sprintf("%d saved session(s):\n", len(sessions)))
+		fmt.Fprintf(&b, "%d saved session(s):\n", len(sessions))
 		for _, s := range sessions {
 			b.WriteString("  - ")
 			b.WriteString(s.PrettyPrint())
@@ -73,12 +73,12 @@ func RegisterClearSession(s *mcp.Server, store *browser.SessionStore) {
 		key, _ := browser.HostKey(in.URL)
 		msg := fmt.Sprintf("cleared session for %s (existed=%v)", key, existed)
 		return &mcp.CallToolResult{
-				Content: []mcp.Content{&mcp.TextContent{Text: msg}},
-			}, ClearSessionOutput{
-				URL:     in.URL,
-				Domain:  key,
-				Cleared: existed,
-				Message: msg,
-			}, nil
+			Content: []mcp.Content{&mcp.TextContent{Text: msg}},
+		}, ClearSessionOutput{
+			URL:     in.URL,
+			Domain:  key,
+			Cleared: existed,
+			Message: msg,
+		}, nil
 	})
 }

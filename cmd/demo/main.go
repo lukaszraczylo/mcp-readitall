@@ -42,13 +42,13 @@ func main() {
 	if err != nil {
 		logger.Fatalf("session store: %v", err)
 	}
-	defer sess.Close()
+	defer func() { _ = sess.Close() }()
 
 	pw, err := browser.New(ctx, logger)
 	if err != nil {
 		logger.Fatalf("browser: %v", err)
 	}
-	defer pw.Close()
+	defer func() { _ = pw.Close() }()
 
 	r := reader.New(pw, sess, logger)
 	res, err := r.Read(ctx, reader.ReadOptions{
